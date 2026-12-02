@@ -1,0 +1,7 @@
+### Experimento 1: max_pasos=2
+[paso 1] razonamiento visible: Voy a ayudarte enseguida. Primero, voy a identificar tu cliente y registrar la avería urgente de la 
+[paso 1] buscar_cliente({'texto': 'Restaurante Lumbre'}) -> [{'id': 2, 'nombre': 'Restaurante Lumbre', 'tipo': 'restaurante', 'distrito': 'Chamberí'}]
+[paso 2] razonamiento visible: Perfecto. Ahora registro la avería como alta prioridad y consulto tus pedidos pendientes:
+  ¿Aprobar crear_incidencia({'cliente_id': 2, 'maquina': 'MAQ-010', 'descripcion': 'Cafetera de dos grupos no calienta. Cliente no puede servir cafés.', 'prioridad': 'alta'})? [s/N] [paso 2] crear_incidencia({'cliente_id': 2, 'maquina': 'MAQ-010', 'descripcion': 'Cafetera de dos grupos no calienta. Cliente no puede servir cafés.', 'prioridad': 'alta'}) -> {'id': 5, 'estado': 'abierta'}
+[paso 2] consultar_pedidos({'cliente_id': 2}) -> [{'id': 1003, 'fecha': '2026-09-28', 'estado': 'pendiente', 'total': 496.4}]
+He alcanzado el límite de pasos sin terminar. Paso el caso a una persona.

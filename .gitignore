@@ -1,0 +1,21 @@
+# Tu .env lleva tu clave de API: no se sube nunca
+.env
+.env.*
+!.env.example
+
+# Entorno virtual y cachés de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Bases de datos generadas (se recrean con python crear_bd.py)
+*.db
+*.sqlite
+*.sqlite3
+
+# Sistema y editores
+.DS_Store
+.vscode/
+.idea/

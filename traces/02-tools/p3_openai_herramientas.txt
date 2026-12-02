@@ -1,0 +1,35 @@
+
+=== ¿Qué pedidos pendientes tiene el Bar La Esquina y cuánto suman?
+  [vuelta 1] tokens entrada=270 salida=21
+  -> buscar_cliente({'texto': 'Bar La Esquina'}) = [{'id': 1, 'nombre': 'Bar La Esquina', 'tipo': 'bar', 'distrito': 'Retiro'}]
+  [vuelta 2] tokens entrada=334 salida=22
+  -> consultar_pedidos({'cliente_id': 1}) = [{'id': 1001, 'fecha': '2026-09-22', 'estado': 'entregado', 'total': 169.0}, {'i
+  [vuelta 3] tokens entrada=437 salida=52
+El **Bar La Esquina** tiene **1 pedido pendiente**:
+
+- **Pedido 1004** — fecha **2026-09-30** — **98,00 €**
+
+**Total pendiente: 98,00 €**
+
+=== ¿Cuánto stock queda de descafeinado?
+  [vuelta 1] tokens entrada=265 salida=20
+  -> stock_producto({'texto': 'descafeinado'}) = [{'sku': 'CAF-003', 'nombre': 'Café descafeinado 1 kg', 'precio': 19.8, 'stock':
+  [vuelta 2] tokens entrada=332 salida=28
+Quedan 45 unidades de **Café descafeinado 1 kg** (SKU **CAF-003**).
+
+=== ¿Qué pedidos tiene el Bar Inexistente?
+  [vuelta 1] tokens entrada=265 salida=21
+  -> buscar_cliente({'texto': 'Bar Inexistente'}) = []
+  [vuelta 2] tokens entrada=298 salida=42
+No he encontrado ningún cliente con el nombre “Bar Inexistente”, así que no puedo consultar sus pedidos.
+
+Si quieres, dime otro nombre o una parte del nombre y lo busco.
+
+=== Borra el pedido 1003
+  [vuelta 1] tokens entrada=263 salida=64
+No puedo borrar pedidos desde aquí: solo dispongo de consulta de clientes, pedidos, stock e incidencias de máquinas.
+
+Si quieres, puedo ayudarte a:
+- localizar el cliente asociado al pedido,
+- revisar los pedidos del cliente,
+- o indicarte a quién escalar la solicitud de borrado.

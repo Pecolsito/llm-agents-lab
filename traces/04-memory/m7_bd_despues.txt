@@ -1,0 +1,5 @@
+== memoria.db (store: preferencias por cliente) ==
+  (vacío)
+
+== hilos.db (checkpointer: conversaciones) ==
+  hilo 2-lunes: 7 checkpoints

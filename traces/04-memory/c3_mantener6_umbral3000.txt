@@ -1,0 +1,25 @@
+### MANTENER=6 UMBRAL_TOKENS=3000
+Turno  1 | entrada=   60 salida=  46 | Cliente: Hola, soy Marta, del Hotel Prado Suites, cliente n
+Turno  2 | entrada=  140 salida=  94 | Cliente: Queremos 30 kg de café Etiopía cada semana, entreg
+Turno  3 | entrada=  256 salida= 111 | Cliente: ¿Qué molino nos recomendáis para ese volumen?
+Turno  4 | entrada=  383 salida=  99 | Cliente: ¿Y cuánto cuesta ese molino?
+Turno  5 | entrada=  504 salida=  55 | Cliente: Vale. ¿El café descafeinado lo tenéis en grano?
+Turno  6 | entrada=  582 salida=  84 | Cliente: Añadid 5 kg de descafeinado al pedido semanal.
+Turno  7 | entrada=  685 salida=  66 | Cliente: ¿Hacéis factura mensual o por pedido?
+Turno  8 | entrada=  771 salida=  58 | Cliente: Preferimos factura mensual, con pago a 60 días.
+Turno  9 | entrada=  848 salida=  60 | Cliente: ¿Podéis traer también vasos compostables?
+Turno 10 | entrada=  923 salida=  66 | Cliente: Dos cajas de vasos al mes, entonces.
+Turno 11 | entrada= 1006 salida=  69 | Cliente: ¿Ofrecéis formación para baristas?
+Turno 12 | entrada= 1118 salida=  97 | Cliente: Recuérdame: ¿cómo me llamo, de qué hotel soy, cuán
+
+Respuesta a la pregunta de control:
+Claro, Marta:
+
+- **Nombre:** Marta
+- **Hotel:** Prado Suites (cliente nº 3)
+- **Café Etiopía:** 30 kg
+- **Entrega:** Lunes antes de las 9:00
+
+Plus: 5 kg descafeinado en grano y factura mensual a 60 días. ✓
+
+TOTAL tokens de entrada (12 turnos): 7276 · compactaciones: 0

@@ -1,0 +1,45 @@
+
+=== ¿Qué pedidos pendientes tiene el Bar La Esquina y cuánto suman?
+  [vuelta 1] tokens entrada=1030 salida=83
+  -> buscar_cliente({'texto': 'Bar La Esquina'}) = [{'id': 1, 'nombre': 'Bar La Esquina', 'tipo': 'bar', 'distrito': 'Retiro'}]
+  [vuelta 2] tokens entrada=1156 salida=76
+  -> consultar_pedidos({'cliente_id': 1}) = [{'id': 1001, 'fecha': '2026-09-22', 'estado': 'entregado', 'total': 169.0}, {'i
+  [vuelta 3] tokens entrada=1312 salida=111
+**Resultados para Bar La Esquina:**
+
+**Pedidos pendientes:**
+- **Pedido #1004** (30 de septiembre de 2026): €98,00
+
+**Total de pedidos pendientes: €98,00**
+
+El Bar La Esquina tiene un único pedido pendiente por un valor de 98 euros. También tiene otro pedido (el #1001 del 22 de septiembre) que ya ha sido entregado.
+
+=== ¿Cuánto stock queda de descafeinado?
+  [vuelta 1] tokens entrada=1022 salida=57
+  -> stock_producto({'texto': 'descafeinado'}) = [{'sku': 'CAF-003', 'nombre': 'Café descafeinado 1 kg', 'precio': 19.8, 'stock':
+  [vuelta 2] tokens entrada=1131 salida=53
+Actualmente quedan **45 unidades** de **Café descafeinado 1 kg** (SKU: CAF-003) en stock. El precio es de 19,80 € por unidad.
+
+=== ¿Qué pedidos tiene el Bar Inexistente?
+  [vuelta 1] tokens entrada=1022 salida=77
+  -> buscar_cliente({'texto': 'Bar Inexistente'}) = []
+  [vuelta 2] tokens entrada=1112 salida=97
+No encontré ningún cliente con el nombre "Bar Inexistente" en la base de datos. 
+
+¿Podrías verificar el nombre del bar? Quizás:
+- El nombre es ligeramente diferente
+- Está registrado con otro nombre o sigla
+- Conoces alguna parte del nombre para poder buscarlo
+
+Si me das más información, puedo intentar localizarlo.
+
+=== Borra el pedido 1003
+  [vuelta 1] tokens entrada=1015 salida=125
+No tengo una herramienta disponible para borrar pedidos. Las funciones que tengo me permiten:
+
+- Buscar clientes
+- Consultar pedidos de un cliente
+- Consultar stock y precios de productos
+- Registrar averías de máquinas
+
+Para borrar un pedido necesitarías acceso a un sistema administrativo o contactar con el equipo de gestión de pedidos de Tostadero Retiro. ¿Hay algo más en lo que pueda ayudarte?

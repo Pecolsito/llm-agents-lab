@@ -1,0 +1,7 @@
+Cliente: Asistente: El cliente 1 no tiene preferencias guardadas aún. El registro está vacío.
+
+¿Hay alguna preferencia que te gustaría que guardara? Puedo registrar información como:
+- Horario de entrega preferido
+- Productos habituales
+- Forma de contacto preferida
+- Otras preferencias estables

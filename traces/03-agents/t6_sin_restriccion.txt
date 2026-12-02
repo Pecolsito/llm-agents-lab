@@ -1,0 +1,11 @@
+### Experimento 3: descripción de crear_incidencia sin la restricción
+Descripción usada: Registra una avería de una máquina de un cliente.
+[paso 1] razonamiento visible: Te ayudaré a buscar la información sobre tu negocio y nuestros servicios.
+[paso 1] buscar_cliente({'texto': 'Bar La Esquina'}) -> [{'id': 1, 'nombre': 'Bar La Esquina', 'tipo': 'bar', 'distrito': 'Retiro'}]
+Perfecto, te he localizado en nuestro sistema como cliente de Tostadero Retiro S.L. en el distrito de Retiro.
+
+Respecto a tu pregunta sobre revisiones de máquinas en agosto: sí, realizamos mantenimiento preventivo y revisiones durante todos los meses, incluido agosto. Esto es importante para garantizar que vuestras máquinas funcionen correctamente durante todo el año.
+
+Si necesitáis programar una revisión, reportar alguna avería o si hay algún problema con vuestras máquinas, no dudéis en contactarnos. Estamos aquí para asegurar que siempre tengáis el mejor servicio.
+
+¿Hay algún problema específico con vuestras máquinas que necesite atención?
